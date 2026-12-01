@@ -1,14 +1,14 @@
 class Contextaudit < Formula
   desc "Measures the real value of your AI coding-assistant context files (AGENTS.md, CLAUDE.md) by running the assistants in isolated containers."
   homepage "https://github.com/280Zo/contextaudit"
-  version "0.1.3"
+  version "0.1.4"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/280Zo/contextaudit/releases/download/v0.1.3/contextaudit-aarch64-apple-darwin.tar.xz"
-    sha256 "0644b9ed00539566ad44d5eb12ae20c2965fba26d83206305a35815c432330c1"
+    url "https://github.com/280Zo/contextaudit/releases/download/v0.1.4/contextaudit-aarch64-apple-darwin.tar.xz"
+    sha256 "ecb666f2775543dc442e73e0a7e6fb1038410ab8e080a26642c174baa945f164"
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/280Zo/contextaudit/releases/download/v0.1.3/contextaudit-x86_64-unknown-linux-gnu.tar.xz"
-    sha256 "2999e90a3bda02bdd2f579552d2b61b10da1cd33163426cff275ab1ad2e3ff80"
+    url "https://github.com/280Zo/contextaudit/releases/download/v0.1.4/contextaudit-x86_64-unknown-linux-gnu.tar.xz"
+    sha256 "ce22e8fc82e90d1607019447c5131831c2f3b649717d9dbdb235367161308e6d"
   end
   license "MIT"
 
